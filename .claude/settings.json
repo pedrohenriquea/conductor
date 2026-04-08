@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean:*)",
+      "Bash(where mvn:*)",
+      "Bash(cmd.exe /c \"where mvn\")",
+      "Bash(cmd.exe /c \"mvn -v\")",
+      "Bash(export PATH=\"$PATH:/c/apache-maven-3.6.3/bin\")",
+      "Read(//c/apache-maven-3.6.3/**)",
+      "Bash(cmd.exe /c \"C:\\\\apache-maven-3.6.3\\\\bin\\\\mvn.cmd -v\")",
+      "Bash(cmd.exe /c \"echo %MAVEN_HOME% && dir C:\\\\apache-maven-3.6.3\\\\bin 2>&1\")",
+      "Bash(powershell.exe -Command \"mvn -v\")",
+      "Bash(cmd.exe /c \"C:\\\\apache-maven-3.6.3\\\\bin\\\\mvn.cmd clean compile -pl conductor-sample -am 2>&1\")",
+      "Read(//c//**)",
+      "Bash(export PATH=\"/c/ProdemgeJEE_52/apache-maven-3.9.9/bin:$PATH\")",
+      "Bash(mvn --version)",
+      "WebFetch(domain:claudelog.com)",
+      "WebFetch(domain:skillsplayground.com)",
+      "Bash(mkdir -p e:/Documentos/Projetos/conductor/.claude/specs/001-composite-steps)",
+      "Bash(mkdir -p e:/Documentos/Projetos/conductor/.claude/specs/002-conductor-sample)",
+      "Bash(mvn dependency:tree -pl conductor-sample -s settings-local.xml -gs settings-local.xml)",
+      "Read(//c/Users/pedro/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5//**)",
+      "Bash(xargs -I{} jar tf {})",
+      "Bash(xargs grep:*)",
+      "Bash(ls e:/Documentos/Projetos/conductor/LICENSE*)",
+      "Bash(mvn spring-boot:run -pl conductor-sample -s settings-local.xml -gs settings-local.xml -Dspring-boot.run.profiles=diagrams)"
+    ],
+    "additionalDirectories": [
+      "e:\\Documentos\\Projetos\\conductor\\.claude",
+      "e:\\Documentos\\Projetos\\conductor\\.claude\\specs"
+    ]
+  }
+}

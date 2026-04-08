@@ -1,0 +1,28 @@
+@startuml
+start
+:Validar Pedido;
+if (Estoque disponivel?) then (sim)
+  :Reservar Estoque;
+else (nao)
+  :Notificar Falta de Estoque;
+endif
+:Processar Pagamento;
+:Notificar Cliente;
+:Emitir Nota Fiscal;
+note right
+  retry 3x
+end note
+:Integrar Logistica;
+note right
+  timeout 5s
+end note
+:Debitar Estoque;
+note right
+  saga: compensate with Estornar Estoque
+end note
+while (Rastreio pendente?)
+  :Atualizar Rastreio;
+endwhile
+:Finalizar Pedido;
+stop
+@enduml
